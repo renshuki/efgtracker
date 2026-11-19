@@ -579,7 +579,17 @@
       "store_url": "https://store.epicgames.com/p/knightica-3be45c",
       "image_url": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1nuxm.png",
       "seller": "Goblinz Studio SAS"
+    },
+    "1f9a12b06b4f437790b6913ad136a08c": {
+      "title": "Mark of the Deep",
+      "description": "Mark of the Deep is an epic pirate-themed adventure with a strong narrative and a thrilling mix of Metroidvania and Souls-Like elements. Embark on this journey, explore the mysteries of a cursed island and find your missing pirate crew!",
+      "original_price": "$19.99",
+      "start_date": "2026-11-19T16:00:00.000Z",
+      "end_date": "2026-11-26T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/p/mark-of-the-deep-f7dc08",
+      "image_url": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-w1ygr.png",
+      "seller": "Light Up Games"
     }
   },
-  "last_checked": "2026-11-12T22:28:42.836121+00:00"
+  "last_checked": "2026-11-19T23:18:36.071140+00:00"
 }

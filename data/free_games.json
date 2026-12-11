@@ -609,7 +609,17 @@
       "store_url": "https://store.epicgames.com/p/strange-antiquities-e37660",
       "image_url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
       "seller": "Iceberg Interactive"
+    },
+    "641526672f1141f68b0c0d2ae293e523": {
+      "title": "Skull and Bones Deluxe Edition",
+      "description": "Skull and Bones Deluxe Edition",
+      "original_price": "0",
+      "start_date": "2026-12-10T16:00:00.000Z",
+      "end_date": "2026-12-17T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
+      "image_url": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "seller": "Epic Dev Test Account"
     }
   },
-  "last_checked": "2026-12-03T18:31:57.803739+00:00"
+  "last_checked": "2026-12-11T08:15:28.141069+00:00"
 }

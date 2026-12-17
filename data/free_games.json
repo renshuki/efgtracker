@@ -619,7 +619,17 @@
       "store_url": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
       "image_url": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
       "seller": "Epic Dev Test Account"
+    },
+    "b5d4165634b946f2a40e5162a7b6288f": {
+      "title": "My Time at Sandrock",
+      "description": "My Time at Sandrock",
+      "original_price": "0",
+      "start_date": "2026-12-17T16:00:00.000Z",
+      "end_date": "2026-12-18T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/p/my-time-at-sandrock",
+      "image_url": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+      "seller": "Epic Dev Test Account"
     }
   },
-  "last_checked": "2026-12-11T08:15:28.141069+00:00"
+  "last_checked": "2026-12-17T20:50:53.230112+00:00"
 }

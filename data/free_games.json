@@ -649,7 +649,17 @@
       "store_url": "https://store.epicgames.com/p/1000xresist-fd0537",
       "image_url": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
       "seller": "Epic Dev Test Account"
+    },
+    "81a75596086e4f83892d91474be74590": {
+      "title": "Graveyard Keeper",
+      "description": "Graveyard Keeper",
+      "original_price": "0",
+      "start_date": "2026-12-20T16:00:00.000Z",
+      "end_date": "2026-12-21T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/p/graveyard-keeper-fa5116",
+      "image_url": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+      "seller": "Epic Dev Test Account"
     }
   },
-  "last_checked": "2026-12-19T19:59:05.574978+00:00"
+  "last_checked": "2026-12-20T20:21:46.807796+00:00"
 }

@@ -679,7 +679,17 @@
       "store_url": "https://store.epicgames.com/p/dungeon-clawler-e9f16f",
       "image_url": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
       "seller": "Epic Dev Test Account"
+    },
+    "86cc1add6fcb4338a3507126ecb8c12b": {
+      "title": "Fortune Seller",
+      "description": "Fortune Seller",
+      "original_price": "0",
+      "start_date": "2026-12-23T16:00:00.000Z",
+      "end_date": "2026-12-24T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/p/fortune-seller-218103",
+      "image_url": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+      "seller": "Epic Dev Test Account"
     }
   },
-  "last_checked": "2026-12-22T21:43:12.177582+00:00"
+  "last_checked": "2026-12-23T21:41:19.840718+00:00"
 }

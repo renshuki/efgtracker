@@ -699,7 +699,17 @@
       "store_url": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
       "image_url": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
       "seller": "Epic Dev Test Account"
+    },
+    "b147a2be906141109b85a94b5a8d54e0": {
+      "title": "DEATHLOOP",
+      "description": "DEATHLOOP",
+      "original_price": "0",
+      "start_date": "2026-12-25T16:00:00.000Z",
+      "end_date": "2026-12-26T16:00:00.000Z",
+      "store_url": "https://store.epicgames.com/p/deathloop",
+      "image_url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+      "seller": "Epic Dev Test Account"
     }
   },
-  "last_checked": "2026-12-24T21:42:57.903571+00:00"
+  "last_checked": "2026-12-25T21:43:29.828633+00:00"
 }
